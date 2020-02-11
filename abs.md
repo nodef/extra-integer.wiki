@@ -1,4 +1,4 @@
-Gets absolute value of 32-bit integer ([xor method]).
+Gets [absolute value] of 32-bit integer ([xor method]).
 
 ```javascript
 integer.abs(x);
@@ -22,4 +22,5 @@ integer.abs(-68);
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 
+[absolute value]: https://en.wikipedia.org/wiki/Absolute_value
 [xor method]: https://graphics.stanford.edu/~seander/bithacks.html#IntegerAbs
