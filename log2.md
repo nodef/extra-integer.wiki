@@ -1,4 +1,4 @@
-Gets log-base-2 of 32-bit integer ([DeBruijn method]).
+Gets [log-base-2] of 32-bit integer ([DeBruijn method]).
 
 ```javascript
 integer.log2(x);
@@ -22,4 +22,5 @@ integer.log2(1);
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 
+[log-base-2]: https://en.wikipedia.org/wiki/Binary_logarithm
 [DeBruijn method]: https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn
