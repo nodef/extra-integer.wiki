@@ -18,4 +18,8 @@ integer.abs(-68);
 // 68
 ```
 
+### reference
+
+- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+
 [xor method]: https://graphics.stanford.edu/~seander/bithacks.html#IntegerAbs
