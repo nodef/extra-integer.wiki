@@ -2,7 +2,7 @@ Checks if value is [32-bit integer].
 
 ```javascript
 integer.is(x);
-x: a value
+// x: a value
 // --> true if 32-bit integer
 ```
 
