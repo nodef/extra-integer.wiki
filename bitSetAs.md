@@ -1,4 +1,4 @@
-Sets bits of 32-bit integer, as per mask (not method).
+Sets bits of 32-bit integer, as per mask ([not method]).
 
 ```javascript
 integer.bitSetAs(x, m, f);
@@ -23,3 +23,5 @@ integer.bitSetAs(0x1234, 0x430, 1);
 ### references
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+
+[not method]: http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching
