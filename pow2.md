@@ -19,4 +19,3 @@ integer.pow2(0);
 ```
 
 [power-of-2]: https://en.wikipedia.org/wiki/Power_of_two
-[log2 method]: https://graphics.stanford.edu/~seander/bithacks.html#IntegerLog10
