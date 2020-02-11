@@ -3,21 +3,21 @@ Sets bits of 32-bit integer, as per mask (not method).
 ```javascript
 integer.bitSetAs(x, m, f);
 // x: an integer
-// n: bit index
+// m: bit mask
 // f: bit value (1)
 ```
 
 ```javascript
 const integer = require('extra-integer');
 
-integer.bitSet(6, 0, 1);
-// 7 (110,0,1 => 111)
+integer.bitSetAs(8, 2, 1);
+// 10 (0x8 set 0x2 => 0xA)
 
-integer.bitSet(6, 2, 1);
-// 6 (110,2,1 => 110)
+integer.bitSetAs(15, 3, 0);
+// 12 (0xF clear 0x3 => 0xC)
 
-integer.bitSet(6, 2, 0);
-// 2 (110,2,0 => 010)
+integer.bitSetAs(0x1234, 0x430, 1);
+// 5684 (0x1234 set 0x430 => 0x1634)
 ```
 
 ### references
