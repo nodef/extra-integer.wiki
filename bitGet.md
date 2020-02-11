@@ -9,14 +9,14 @@ integer.bitGet(x, i);
 ```javascript
 const integer = require('extra-integer');
 
-integer.bitGet(5, 0);
-// 1 (101,0 => 1)
+integer.bitGet(6, 0);
+// 0 (110,0 => 0)
 
-integer.bitGet(5, 1);
-// 0 (101,1 => 0)
+integer.bitGet(6, 1);
+// 1 (110,1 => 1)
 
-integer.bitGet(5, 2);
-// 1 (101,2 => 1)
+integer.bitGet(6, 2);
+// 1 (110,2 => 1)
 ```
 
 ### references
