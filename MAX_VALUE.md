@@ -8,6 +8,6 @@ integer.MAX_VALUE;
 ```javascript
 const integer = require('extra-integer');
 
-integer.MIN_VALUE;
+integer.MAX_VALUE;
 // 2147483647
 ```
