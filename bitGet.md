@@ -3,7 +3,7 @@ Gets a bit of 32-bit integer (right-shift method).
 ```javascript
 integer.bitGet(x, i);
 // x: an integer
-// n: bit index
+// i: bit index
 ```
 
 ```javascript
