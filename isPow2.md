@@ -1,25 +1,26 @@
-Gets [power-of-10] of 32-bit integer (lookup method).
+Checks if 32-bit integer is a [power-of-2] ([decrement method]).
 
 ```javascript
-integer.pow10(x);
+integer.isPow2(x);
 // x: an integer
 ```
 
 ```javascript
 const integer = require('extra-integer');
 
-integer.pow10(4);
-// 10000
+integer.isPow2(1024);
+// true
 
-integer.pow10(2);
-// 100
+integer.isPow2(63);
+// false
 
-integer.pow10(0);
-// 1
+integer.isPow2(1);
+// true
 ```
 
 ### references
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 
-[power-of-10]: https://en.wikipedia.org/wiki/Power_of_10
+[power-of-2]: https://en.wikipedia.org/wiki/Power_of_two
+[decrement method]: https://graphics.stanford.edu/~seander/bithacks.html#DetermineIfPowerOf2
