@@ -18,4 +18,8 @@ integer.pow2(0);
 // 1
 ```
 
+### references
+
+- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+
 [power-of-2]: https://en.wikipedia.org/wiki/Power_of_two
