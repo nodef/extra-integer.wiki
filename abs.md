@@ -2,7 +2,7 @@ Gets absolute value of 32-bit integer ([xor method]).
 
 ```javascript
 integer.abs(x);
-x: an integer
+// x: an integer
 ```
 
 ```javascript
