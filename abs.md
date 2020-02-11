@@ -18,7 +18,7 @@ integer.abs(-68);
 // 68
 ```
 
-### reference
+### references
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 
