@@ -1,21 +1,15 @@
-Checks if value is [boolean].
+Minimum 32-bit integer value.
 
 ```javascript
-boolean.is(value);
-// --> true if boolean
+integer.MIN_VALUE;
+// --> -2147483648
 ```
 
 ```javascript
-const boolean = require('extra-boolean');
+const integer = require('extra-integer');
 
-boolean.is(false);
-// true
-
-boolean.is(0);
-// false
-
-boolean.is('1');
-// false
+integer.MIN_VALUE;
+// -2147483648
 ```
 
 [boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean
