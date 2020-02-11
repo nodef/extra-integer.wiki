@@ -3,7 +3,7 @@ Sets a bit of 32-bit integer (left-shift method).
 ```javascript
 integer.bitSet(x, i, f);
 // x: an integer
-// n: bit index
+// i: bit index
 // f: bit value (1)
 ```
 
