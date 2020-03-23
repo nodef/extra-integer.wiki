@@ -1,4 +1,4 @@
-Minimum 32-bit integer value.
+Minimum int32 value.
 
 ```javascript
 integer.MIN_VALUE;

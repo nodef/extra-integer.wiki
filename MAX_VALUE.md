@@ -1,4 +1,4 @@
-Maximum 32-bit integer value.
+Maximum int32 value.
 
 ```javascript
 integer.MAX_VALUE;

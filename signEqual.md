@@ -1,9 +1,9 @@
-Checks if two 32-bit integers have equal sign ([xor method]).
+Checks if two values have equal sign ([xor method]).
 
 ```javascript
 integer.signEqual(x, y);
-// x: first integer
-// y: second integer
+// x: first int32
+// y: second int32
 ```
 
 ```javascript

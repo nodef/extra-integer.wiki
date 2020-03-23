@@ -1,8 +1,8 @@
-Gets [log-base-2] of 32-bit integer ([DeBruijn method]).
+Gets [log-base-2] ([DeBruijn method]).
 
 ```javascript
 integer.log2(x);
-// x: an integer
+// x: an int32
 ```
 
 ```javascript

@@ -1,8 +1,8 @@
-Gets [power-of-10] of 32-bit integer (lookup method).
+Gets [power-of-10] (lookup method).
 
 ```javascript
 integer.pow10(x);
-// x: an integer
+// x: an int32
 ```
 
 ```javascript

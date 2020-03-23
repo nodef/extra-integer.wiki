@@ -1,8 +1,8 @@
-Gets next [power-of-2] of 32-bit integer ([bit-shift method]).
+Gets next [power-of-2] ([bit-shift method]).
 
 ```javascript
 integer.nextPow2(x);
-// x: an integer
+// x: an int32
 ```
 
 ```javascript

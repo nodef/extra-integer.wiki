@@ -1,8 +1,8 @@
-Gets [power-of-2] of 32-bit integer (left-shift method).
+Gets [power-of-2] (left-shift method).
 
 ```javascript
 integer.pow2(x);
-// x: an integer
+// x: an int32
 ```
 
 ```javascript

@@ -1,8 +1,8 @@
-Gets [log-base-10] of 32-bit integer ([log2 method]).
+Gets [log-base-10] ([log2 method]).
 
 ```javascript
 integer.log10(x);
-// x: an integer
+// x: an int32
 ```
 
 ```javascript

@@ -1,9 +1,8 @@
-Checks if value is [32-bit integer].
+Checks if value is [int32].
 
 ```javascript
 integer.is(x);
 // x: a value
-// --> true if 32-bit integer
 ```
 
 ```javascript
@@ -19,4 +18,4 @@ integer.is('e');
 // false
 ```
 
-[32-bit integer]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators
+[int32]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators
