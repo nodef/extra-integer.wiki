@@ -1,4 +1,4 @@
-Gets [log-base-10] ([log2 method]).
+Gets [log-base-10].
 
 ```javascript
 integer.log10(x);
@@ -20,7 +20,6 @@ integer.log10(1);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Log2 method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLog10)
 
 [log-base-10]: https://en.wikipedia.org/wiki/Common_logarithm
-[log2 method]: https://graphics.stanford.edu/~seander/bithacks.html#IntegerLog10

@@ -1,4 +1,4 @@
-Gets [log-base-2] ([DeBruijn method]).
+Gets [log-base-2].
 
 ```javascript
 integer.log2(x);
@@ -20,7 +20,6 @@ integer.log2(1);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [DeBruijn method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn)
 
 [log-base-2]: https://en.wikipedia.org/wiki/Binary_logarithm
-[DeBruijn method]: https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn

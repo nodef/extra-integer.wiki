@@ -1,4 +1,4 @@
-Gets [absolute value] ([xor method]).
+Gets [absolute value].
 
 ```javascript
 integer.abs(x);
@@ -20,7 +20,6 @@ integer.abs(-68);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [XOR method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerAbs)
 
 [absolute value]: https://en.wikipedia.org/wiki/Absolute_value
-[xor method]: https://graphics.stanford.edu/~seander/bithacks.html#IntegerAbs

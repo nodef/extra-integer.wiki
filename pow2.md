@@ -1,4 +1,4 @@
-Gets [power-of-2] (left-shift method).
+Gets [power-of-2].
 
 ```javascript
 integer.pow2(x);
@@ -20,6 +20,6 @@ integer.pow2(0);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 
 [power-of-2]: https://en.wikipedia.org/wiki/Power_of_two

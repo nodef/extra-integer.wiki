@@ -1,4 +1,4 @@
-Checks if two values have equal sign ([xor method]).
+Checks if two values have equal sign.
 
 ```javascript
 integer.signEqual(x, y);
@@ -21,6 +21,4 @@ integer.signEqual(-21, -13);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
-
-[xor method]: https://graphics.stanford.edu/~seander/bithacks.html#DetectOppositeSigns
+- [XOR method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#DetectOppositeSigns)

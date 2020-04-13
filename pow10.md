@@ -1,4 +1,4 @@
-Gets [power-of-10] (lookup method).
+Gets [power-of-10].
 
 ```javascript
 integer.pow10(x);
@@ -20,6 +20,6 @@ integer.pow10(0);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Lookup method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 
 [power-of-10]: https://en.wikipedia.org/wiki/Power_of_10

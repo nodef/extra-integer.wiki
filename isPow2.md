@@ -1,4 +1,4 @@
-Checks if value is a [power-of-2] ([decrement method]).
+Checks if value is a [power-of-2].
 
 ```javascript
 integer.isPow2(x);
@@ -20,7 +20,6 @@ integer.isPow2(1);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Decrement method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#DetermineIfPowerOf2)
 
 [power-of-2]: https://en.wikipedia.org/wiki/Power_of_two
-[decrement method]: https://graphics.stanford.edu/~seander/bithacks.html#DetermineIfPowerOf2
