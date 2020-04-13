@@ -1,4 +1,4 @@
-Checks if two values have equal sign (xor method). [:running:] [:vhs:] [:package:] [:moon:]
+Checks if two values have equal sign. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.signEqual(x, y);

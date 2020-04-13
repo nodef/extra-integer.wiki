@@ -1,4 +1,4 @@
-Gets [power-of-2] (left-shift method). [:running:] [:vhs:] [:package:] [:moon:]
+Gets [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.pow2(x);

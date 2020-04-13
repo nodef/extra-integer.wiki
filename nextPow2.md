@@ -1,4 +1,4 @@
-Gets next [power-of-2] (bit-shift method). [:running:] [:vhs:] [:package:] [:moon:]
+Gets next [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.nextPow2(x);

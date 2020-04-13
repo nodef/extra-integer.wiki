@@ -1,4 +1,4 @@
-Gets [log-base-10] (log2 method). [:running:] [:vhs:] [:package:] [:moon:]
+Gets [log-base-10]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.log10(x);

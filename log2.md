@@ -1,4 +1,4 @@
-Gets [log-base-2] (DeBruijn method). [:running:] [:vhs:] [:package:] [:moon:]
+Gets [log-base-2]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.log2(x);

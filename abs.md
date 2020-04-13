@@ -1,4 +1,4 @@
-Gets [absolute value] (xor method). [:running:] [:vhs:] [:package:] [:moon:]
+Gets [absolute value]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.abs(x);

@@ -1,4 +1,4 @@
-Checks if value is a [power-of-2] (decrement method). [:running:] [:vhs:] [:package:] [:moon:]
+Checks if value is a [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.isPow2(x);

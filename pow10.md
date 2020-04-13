@@ -1,4 +1,4 @@
-Gets [power-of-10] (lookup method). [:running:] [:vhs:] [:package:] [:moon:]
+Gets [power-of-10]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.pow10(x);
