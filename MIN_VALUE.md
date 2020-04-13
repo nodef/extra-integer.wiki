@@ -1,8 +1,7 @@
-Minimum int32 value.
+Minimum int32 value. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.MIN_VALUE;
-// --> -2147483648
 ```
 
 ```javascript
@@ -11,3 +10,7 @@ const integer = require('extra-integer');
 integer.MIN_VALUE;
 // -2147483648
 ```
+[:running:]: https://npm.runkit.com/@extra-integer/min-value
+[:package:]: https://www.npmjs.com/package/@extra-integer/min-value
+[:moon:]: https://www.npmjs.com/package/@extra-integer/min-value.min
+[:vhs:]: https://asciinema.org/a/319535

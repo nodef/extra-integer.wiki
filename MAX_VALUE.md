@@ -1,8 +1,7 @@
-Maximum int32 value.
+Maximum int32 value. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.MAX_VALUE;
-// --> 2147483647
 ```
 
 ```javascript
@@ -11,3 +10,8 @@ const integer = require('extra-integer');
 integer.MAX_VALUE;
 // 2147483647
 ```
+
+[:running:]: https://npm.runkit.com/@extra-integer/max-value
+[:package:]: https://www.npmjs.com/package/@extra-integer/max-value
+[:moon:]: https://www.npmjs.com/package/@extra-integer/max-value.min
+[:vhs:]: https://asciinema.org/a/319534

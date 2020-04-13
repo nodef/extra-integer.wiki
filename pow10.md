@@ -1,4 +1,4 @@
-Gets [power-of-10].
+Gets [power-of-10] (lookup method). [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.pow10(x);
@@ -23,3 +23,7 @@ integer.pow10(0);
 - [Lookup method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 
 [power-of-10]: https://en.wikipedia.org/wiki/Power_of_10
+[:running:]: https://npm.runkit.com/@extra-integer/pow10
+[:vhs:]: https://asciinema.org/a/319527
+[:package:]: https://www.npmjs.com/package/@extra-integer/pow10
+[:moon:]: https://www.npmjs.com/package/@extra-integer/pow10.min

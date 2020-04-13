@@ -1,8 +1,8 @@
-Checks if value is [int32].
+Checks if value is [int32]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
-integer.is(x);
-// x: a value
+integer.is(v);
+// v: a value
 ```
 
 ```javascript
@@ -19,3 +19,7 @@ integer.is('e');
 ```
 
 [int32]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators
+[:running:]: https://npm.runkit.com/@extra-integer/is
+[:package:]: https://www.npmjs.com/package/@extra-integer/is
+[:moon:]: https://www.npmjs.com/package/@extra-integer/is.min
+[:vhs:]: https://asciinema.org/a/319536

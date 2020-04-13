@@ -1,4 +1,4 @@
-Gets [power-of-2].
+Gets [power-of-2] (left-shift method). [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.pow2(x);
@@ -23,3 +23,7 @@ integer.pow2(0);
 - [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 
 [power-of-2]: https://en.wikipedia.org/wiki/Power_of_two
+[:running:]: https://npm.runkit.com/@extra-integer/pow2
+[:vhs:]: https://asciinema.org/a/319528
+[:package:]: https://www.npmjs.com/package/@extra-integer/pow2
+[:moon:]: https://www.npmjs.com/package/@extra-integer/pow2.min

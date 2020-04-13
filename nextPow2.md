@@ -1,4 +1,4 @@
-Gets next [power-of-2].
+Gets next [power-of-2] (bit-shift method). [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 integer.nextPow2(x);
@@ -23,3 +23,7 @@ integer.nextPow2(1);
 - [Bit-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#RoundUpPowerOf2)
 
 [power-of-2]: https://en.wikipedia.org/wiki/Power_of_two
+[:running:]: https://npm.runkit.com/@extra-integer/next-pow2
+[:vhs:]: https://asciinema.org/a/319526
+[:package:]: https://www.npmjs.com/package/@extra-integer/next-pow2
+[:moon:]: https://www.npmjs.com/package/@extra-integer/next-pow2.min
