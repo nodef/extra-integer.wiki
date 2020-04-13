@@ -24,6 +24,6 @@ integer.abs(-68);
 
 [absolute value]: https://en.wikipedia.org/wiki/Absolute_value
 [:running:]: https://npm.runkit.com/@extra-integer/abs
-[:vhs:]: https://asciinema.org/a/319521
 [:package:]: https://www.npmjs.com/package/@extra-integer/abs
 [:moon:]: https://www.npmjs.com/package/@extra-integer/abs.min
+[:vhs:]: https://asciinema.org/a/319545

@@ -14,4 +14,4 @@ integer.MAX_VALUE;
 [:running:]: https://npm.runkit.com/@extra-integer/max-value
 [:package:]: https://www.npmjs.com/package/@extra-integer/max-value
 [:moon:]: https://www.npmjs.com/package/@extra-integer/max-value.min
-[:vhs:]: https://asciinema.org/a/319534
+[:vhs:]: https://asciinema.org/a/319543

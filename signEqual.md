@@ -22,7 +22,8 @@ integer.signEqual(-21, -13);
 ### references
 
 - [XOR method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#DetectOppositeSigns)
+
 [:running:]: https://npm.runkit.com/@extra-integer/sign-equal
-[:vhs:]: https://asciinema.org/a/319529
 [:package:]: https://www.npmjs.com/package/@extra-integer/sign-equal
 [:moon:]: https://www.npmjs.com/package/@extra-integer/sign-equal.min
+[:vhs:]: https://asciinema.org/a/319553

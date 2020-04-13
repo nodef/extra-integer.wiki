@@ -24,6 +24,6 @@ integer.log10(1);
 
 [log-base-10]: https://en.wikipedia.org/wiki/Common_logarithm
 [:running:]: https://npm.runkit.com/@extra-integer/log10
-[:vhs:]: https://asciinema.org/a/319524
 [:package:]: https://www.npmjs.com/package/@extra-integer/log10
 [:moon:]: https://www.npmjs.com/package/@extra-integer/log10.min
+[:vhs:]: https://asciinema.org/a/319548

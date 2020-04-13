@@ -22,4 +22,4 @@ integer.is('e');
 [:running:]: https://npm.runkit.com/@extra-integer/is
 [:package:]: https://www.npmjs.com/package/@extra-integer/is
 [:moon:]: https://www.npmjs.com/package/@extra-integer/is.min
-[:vhs:]: https://asciinema.org/a/319536
+[:vhs:]: https://asciinema.org/a/319546
