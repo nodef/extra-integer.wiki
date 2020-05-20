@@ -1,4 +1,4 @@
-Maximum int32 value. [:running:] [:vhs:] [:package:] [:moon:]
+Maximum int32 value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 integer.MAX_VALUE;
@@ -15,3 +15,4 @@ integer.MAX_VALUE;
 [:package:]: https://www.npmjs.com/package/@extra-integer/max-value
 [:moon:]: https://www.npmjs.com/package/@extra-integer/max-value.min
 [:vhs:]: https://asciinema.org/a/319543
+[:ledger:]: https://unpkg.com/@extra-integer/max-value/

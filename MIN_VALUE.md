@@ -1,4 +1,4 @@
-Minimum int32 value. [:running:] [:vhs:] [:package:] [:moon:]
+Minimum int32 value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 integer.MIN_VALUE;
@@ -15,3 +15,4 @@ integer.MIN_VALUE;
 [:package:]: https://www.npmjs.com/package/@extra-integer/min-value
 [:moon:]: https://www.npmjs.com/package/@extra-integer/min-value.min
 [:vhs:]: https://asciinema.org/a/319544
+[:ledger:]: https://unpkg.com/@extra-integer/min-value/

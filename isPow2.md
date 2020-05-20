@@ -1,4 +1,4 @@
-Checks if value is a [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if value is a [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 integer.isPow2(x);
@@ -27,3 +27,4 @@ integer.isPow2(1);
 [:package:]: https://www.npmjs.com/package/@extra-integer/is-pow2
 [:moon:]: https://www.npmjs.com/package/@extra-integer/is-pow2.min
 [:vhs:]: https://asciinema.org/a/319547
+[:ledger:]: https://unpkg.com/@extra-integer/is-pow2/

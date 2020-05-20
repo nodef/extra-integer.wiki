@@ -1,4 +1,4 @@
-Gets [log-base-2]. [:running:] [:vhs:] [:package:] [:moon:]
+Gets [log-base-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 integer.log2(x);
@@ -27,3 +27,4 @@ integer.log2(1);
 [:package:]: https://www.npmjs.com/package/@extra-integer/log2
 [:moon:]: https://www.npmjs.com/package/@extra-integer/log2.min
 [:vhs:]: https://asciinema.org/a/319549
+[:ledger:]: https://unpkg.com/@extra-integer/log2/

@@ -1,4 +1,4 @@
-Checks if value is [int32]. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if value is [int32]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 integer.is(v);
@@ -23,3 +23,4 @@ integer.is('e');
 [:package:]: https://www.npmjs.com/package/@extra-integer/is
 [:moon:]: https://www.npmjs.com/package/@extra-integer/is.min
 [:vhs:]: https://asciinema.org/a/319546
+[:ledger:]: https://unpkg.com/@extra-integer/is/

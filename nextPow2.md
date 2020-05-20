@@ -1,4 +1,4 @@
-Gets next [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:]
+Gets next [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 integer.nextPow2(x);
@@ -27,3 +27,4 @@ integer.nextPow2(1);
 [:package:]: https://www.npmjs.com/package/@extra-integer/next-pow2
 [:moon:]: https://www.npmjs.com/package/@extra-integer/next-pow2.min
 [:vhs:]: https://asciinema.org/a/319550
+[:ledger:]: https://unpkg.com/@extra-integer/next-pow2/

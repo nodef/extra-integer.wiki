@@ -1,4 +1,4 @@
-Checks if two values have equal sign. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if two values have equal sign. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 integer.signEqual(x, y);
@@ -27,3 +27,4 @@ integer.signEqual(-21, -13);
 [:package:]: https://www.npmjs.com/package/@extra-integer/sign-equal
 [:moon:]: https://www.npmjs.com/package/@extra-integer/sign-equal.min
 [:vhs:]: https://asciinema.org/a/319553
+[:ledger:]: https://unpkg.com/@extra-integer/sign-equal/

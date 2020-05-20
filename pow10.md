@@ -1,4 +1,4 @@
-Gets [power-of-10]. [:running:] [:vhs:] [:package:] [:moon:]
+Gets [power-of-10]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 integer.pow10(x);
@@ -27,3 +27,4 @@ integer.pow10(0);
 [:package:]: https://www.npmjs.com/package/@extra-integer/pow10
 [:moon:]: https://www.npmjs.com/package/@extra-integer/pow10.min
 [:vhs:]: https://asciinema.org/a/319551
+[:ledger:]: https://unpkg.com/@extra-integer/pow10/
