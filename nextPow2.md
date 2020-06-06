@@ -1,4 +1,5 @@
 Gets next [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [log2], [pow2], [isPow2], [nextPow2].
 
 ```javascript
 integer.nextPow2(x);

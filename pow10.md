@@ -1,4 +1,6 @@
 Gets [power-of-10]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [pow2], [pow10].<br>
+> Similar: [log2], [pow2], [isPow2], [nextPow2].
 
 ```javascript
 integer.pow10(x);

@@ -1,4 +1,5 @@
 Maximum int32 value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [MIN_VALUE], [MAX_VALUE].
 
 ```javascript
 integer.MAX_VALUE;
