@@ -31,3 +31,8 @@ integer.log10(1);
 [:moon:]: https://www.npmjs.com/package/@extra-integer/log10.min
 [:vhs:]: https://asciinema.org/a/319548
 [:ledger:]: https://unpkg.com/@extra-integer/log10/
+[log2]: https://github.com/nodef/extra-integer/wiki/log2
+[log10]: https://github.com/nodef/extra-integer/wiki/log10
+[pow2]: https://github.com/nodef/extra-integer/wiki/pow2
+[isPow2]: https://github.com/nodef/extra-integer/wiki/isPow2
+[nextPow2]: https://github.com/nodef/extra-integer/wiki/nextPow2

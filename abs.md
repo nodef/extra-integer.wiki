@@ -30,3 +30,5 @@ integer.abs(-68);
 [:moon:]: https://www.npmjs.com/package/@extra-integer/abs.min
 [:vhs:]: https://asciinema.org/a/319545
 [:ledger:]: https://unpkg.com/@extra-integer/abs/
+[abs]: https://github.com/nodef/extra-integer/wiki/abs
+[signEqual]: https://github.com/nodef/extra-integer/wiki/signEqual

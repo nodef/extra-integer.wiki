@@ -17,3 +17,5 @@ integer.MIN_VALUE;
 [:moon:]: https://www.npmjs.com/package/@extra-integer/min-value.min
 [:vhs:]: https://asciinema.org/a/319544
 [:ledger:]: https://unpkg.com/@extra-integer/min-value/
+[MIN_VALUE]: https://github.com/nodef/extra-integer/wiki/MIN_VALUE
+[MAX_VALUE]: https://github.com/nodef/extra-integer/wiki/MAX_VALUE

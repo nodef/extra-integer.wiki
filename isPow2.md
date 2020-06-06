@@ -30,3 +30,7 @@ integer.isPow2(1);
 [:moon:]: https://www.npmjs.com/package/@extra-integer/is-pow2.min
 [:vhs:]: https://asciinema.org/a/319547
 [:ledger:]: https://unpkg.com/@extra-integer/is-pow2/
+[log2]: https://github.com/nodef/extra-integer/wiki/log2
+[pow2]: https://github.com/nodef/extra-integer/wiki/pow2
+[isPow2]: https://github.com/nodef/extra-integer/wiki/isPow2
+[nextPow2]: https://github.com/nodef/extra-integer/wiki/nextPow2

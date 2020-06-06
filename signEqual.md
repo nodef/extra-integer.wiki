@@ -29,3 +29,5 @@ integer.signEqual(-21, -13);
 [:moon:]: https://www.npmjs.com/package/@extra-integer/sign-equal.min
 [:vhs:]: https://asciinema.org/a/319553
 [:ledger:]: https://unpkg.com/@extra-integer/sign-equal/
+[abs]: https://github.com/nodef/extra-integer/wiki/abs
+[signEqual]: https://github.com/nodef/extra-integer/wiki/signEqual
