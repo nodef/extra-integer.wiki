@@ -21,6 +21,7 @@ integer.isPow2(1);
 ### references
 
 - [Decrement method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#DetermineIfPowerOf2)
+- [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [power-of-2]: https://en.wikipedia.org/wiki/Power_of_two
 [:running:]: https://npm.runkit.com/@extra-integer/is-pow2

@@ -21,6 +21,7 @@ integer.abs(-68);
 ### references
 
 - [XOR method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerAbs)
+- [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [absolute value]: https://en.wikipedia.org/wiki/Absolute_value
 [:running:]: https://npm.runkit.com/@extra-integer/abs

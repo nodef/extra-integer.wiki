@@ -21,6 +21,7 @@ integer.log2(1);
 ### references
 
 - [DeBruijn method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn)
+- [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [log-base-2]: https://en.wikipedia.org/wiki/Binary_logarithm
 [:running:]: https://npm.runkit.com/@extra-integer/log2

@@ -21,6 +21,7 @@ integer.log10(1);
 ### references
 
 - [Log2 method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLog10)
+- [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [log-base-10]: https://en.wikipedia.org/wiki/Common_logarithm
 [:running:]: https://npm.runkit.com/@extra-integer/log10
