@@ -1,6 +1,6 @@
 Gets [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [pow2], [pow10].<br>
-> Similar: [log2], [pow2], [isPow2], [nextPow2].
+> Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
 ```javascript
 integer.pow2(x);
@@ -35,3 +35,4 @@ integer.pow2(0);
 [log2]: https://github.com/nodef/extra-integer/wiki/log2
 [isPow2]: https://github.com/nodef/extra-integer/wiki/isPow2
 [nextPow2]: https://github.com/nodef/extra-integer/wiki/nextPow2
+[prevPow2]: https://github.com/nodef/extra-integer/wiki/prevPow2

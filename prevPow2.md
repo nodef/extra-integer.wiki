@@ -1,5 +1,5 @@
 Gets previous [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [log2], [pow2], [isPow2], [nextPow2].
+> Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
 ```javascript
 integer.prevPow2(x);
@@ -33,3 +33,5 @@ integer.prevPow2(1);
 [:package:]: https://www.npmjs.com/package/@extra-integer/prev-pow2
 [:moon:]: https://www.npmjs.com/package/@extra-integer/prev-pow2.min
 [:ledger:]: https://unpkg.com/@extra-integer/prev-pow2/
+[:vhs:]: https://asciinema.org/a/337158
+[prevPow2]: https://github.com/nodef/extra-integer/wiki/prevPow2
