@@ -1,21 +1,21 @@
-Gets next [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets previous [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [log2], [pow2], [isPow2], [nextPow2].
 
 ```javascript
-integer.nextPow2(x);
+integer.prevPow2(x);
 // x: an int32
 ```
 
 ```javascript
 const integer = require('extra-integer');
 
-integer.nextPow2(63);
-// 64
+integer.prevPow2(63);
+// 32
 
-integer.nextPow2(128);
+integer.prevPow2(128);
 // 128
 
-integer.nextPow2(1);
+integer.prevPow2(1);
 // 1
 ```
 
@@ -30,3 +30,7 @@ integer.nextPow2(1);
 [pow2]: https://github.com/nodef/extra-integer/wiki/pow2
 [isPow2]: https://github.com/nodef/extra-integer/wiki/isPow2
 [nextPow2]: https://github.com/nodef/extra-integer/wiki/nextPow2
+[:running:]: https://npm.runkit.com/@extra-integer/prev-pow2
+[:package:]: https://www.npmjs.com/package/@extra-integer/prev-pow2
+[:moon:]: https://www.npmjs.com/package/@extra-integer/prev-pow2.min
+[:ledger:]: https://unpkg.com/@extra-integer/prev-pow2/
