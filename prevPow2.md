@@ -25,7 +25,6 @@ integer.prevPow2(1);
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [power-of-2]: https://en.wikipedia.org/wiki/Power_of_two
-[:vhs:]: https://asciinema.org/a/319550
 [log2]: https://github.com/nodef/extra-integer/wiki/log2
 [pow2]: https://github.com/nodef/extra-integer/wiki/pow2
 [isPow2]: https://github.com/nodef/extra-integer/wiki/isPow2
