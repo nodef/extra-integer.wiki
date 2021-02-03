@@ -2,6 +2,8 @@ Checks if two values have equal sign. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [abs], [signEqual].
 
+<br>
+
 ```javascript
 integer.signEqual(x, y);
 // x: first int32
@@ -19,9 +21,12 @@ integer.signEqual(20, -13);
 
 integer.signEqual(-21, -13);
 // true
-```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [XOR method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#DetectOppositeSigns)
 

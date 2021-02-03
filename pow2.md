@@ -3,6 +3,8 @@ Gets [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [pow2], [pow10].<br>
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
+<br>
+
 ```javascript
 integer.pow2(x);
 // x: an int32
@@ -19,9 +21,12 @@ integer.pow2(2);
 
 integer.pow2(0);
 // 1
-```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 

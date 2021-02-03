@@ -2,6 +2,8 @@ Minimum int32 value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [MIN_VALUE], [MAX_VALUE].
 
+<br>
+
 ```javascript
 integer.MIN_VALUE;
 ```

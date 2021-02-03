@@ -3,6 +3,8 @@ Gets [log-base-10]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [log2], [log10].<br>
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
+<br>
+
 ```javascript
 integer.log10(x);
 // x: an int32
@@ -19,9 +21,12 @@ integer.log10(999);
 
 integer.log10(1);
 // 0
-```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Log2 method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLog10)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)

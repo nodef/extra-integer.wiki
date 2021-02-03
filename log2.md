@@ -3,6 +3,8 @@ Gets [log-base-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [log2], [log10].<br>
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
+<br>
+
 ```javascript
 integer.log2(x);
 // x: an int32
@@ -19,9 +21,12 @@ integer.log2(31);
 
 integer.log2(1);
 // 0
-```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [DeBruijn method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)

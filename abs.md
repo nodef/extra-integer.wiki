@@ -2,6 +2,8 @@ Gets [absolute value]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [abs], [signEqual].
 
+<br>
+
 ```javascript
 integer.abs(x);
 // x: an int32
@@ -20,7 +22,11 @@ integer.abs(-68);
 // 68
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [XOR method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerAbs)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)

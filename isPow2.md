@@ -2,6 +2,8 @@ Checks if value is a [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:le
 
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
+<br>
+
 ```javascript
 integer.isPow2(x);
 // x: an int32
@@ -18,9 +20,12 @@ integer.isPow2(63);
 
 integer.isPow2(1);
 // true
-```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Decrement method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#DetermineIfPowerOf2)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)

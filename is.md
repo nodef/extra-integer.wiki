@@ -1,5 +1,7 @@
 Checks if value is [int32]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 integer.is(v);
 // v: a value

@@ -3,6 +3,8 @@ Gets [power-of-10]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [pow2], [pow10].<br>
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
+<br>
+
 ```javascript
 integer.pow10(x);
 // x: an int32
@@ -19,9 +21,12 @@ integer.pow10(2);
 
 integer.pow10(0);
 // 1
-```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Lookup method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 

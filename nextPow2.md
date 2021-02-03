@@ -2,6 +2,8 @@ Gets next [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
+<br>
+
 ```javascript
 integer.nextPow2(x);
 // x: an int32
@@ -18,9 +20,12 @@ integer.nextPow2(128);
 
 integer.nextPow2(1);
 // 1
-```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Bit-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#RoundUpPowerOf2)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
