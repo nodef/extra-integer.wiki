@@ -1,4 +1,12 @@
-Gets [power-of-10]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds [power-of-10].
+[:package:](https://www.npmjs.com/package/@extra-integer/pow-10)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-integer)
+[:running:](https://npm.runkit.com/@extra-integer/pow-10)
+[:vhs:](https://asciinema.org/a/319551)
+[:moon:](https://www.npmjs.com/package/@extra-integer/pow-10.min)
+[:scroll:](https://unpkg.com/@extra-integer/pow-10/)
+[:newspaper:](https://nodef.github.io/extra-integer/)
+[:blue_book:](https://github.com/nodef/extra-integer/wiki/)
 
 > Alternatives: [pow2], [pow10].<br>
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
@@ -21,6 +29,7 @@ integer.pow10(2);
 
 integer.pow10(0);
 // 1
+```
 
 <br>
 <br>
@@ -31,11 +40,6 @@ integer.pow10(0);
 - [Lookup method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 
 [power-of-10]: https://en.wikipedia.org/wiki/Power_of_10
-[:running:]: https://npm.runkit.com/@extra-integer/pow10
-[:package:]: https://www.npmjs.com/package/@extra-integer/pow10
-[:moon:]: https://www.npmjs.com/package/@extra-integer/pow10.min
-[:vhs:]: https://asciinema.org/a/319551
-[:ledger:]: https://unpkg.com/@extra-integer/pow10/
 [pow2]: https://github.com/nodef/extra-integer/wiki/pow2
 [pow10]: https://github.com/nodef/extra-integer/wiki/pow10
 [log2]: https://github.com/nodef/extra-integer/wiki/log2

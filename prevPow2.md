@@ -1,4 +1,12 @@
-Gets previous [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds previous [power-of-2].
+[:package:](https://www.npmjs.com/package/@extra-integer/prev-pow-2)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-integer)
+[:running:](https://npm.runkit.com/@extra-integer/prev-pow-2)
+[:vhs:](https://asciinema.org/a/337158)
+[:moon:](https://www.npmjs.com/package/@extra-integer/prev-pow-2.min)
+[:scroll:](https://unpkg.com/@extra-integer/prev-pow-2/)
+[:newspaper:](https://nodef.github.io/extra-integer/)
+[:blue_book:](https://github.com/nodef/extra-integer/wiki/)
 
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
@@ -20,6 +28,7 @@ integer.prevPow2(128);
 
 integer.prevPow2(1);
 // 1
+```
 
 <br>
 <br>
@@ -35,9 +44,4 @@ integer.prevPow2(1);
 [pow2]: https://github.com/nodef/extra-integer/wiki/pow2
 [isPow2]: https://github.com/nodef/extra-integer/wiki/isPow2
 [nextPow2]: https://github.com/nodef/extra-integer/wiki/nextPow2
-[:running:]: https://npm.runkit.com/@extra-integer/prev-pow2
-[:package:]: https://www.npmjs.com/package/@extra-integer/prev-pow2
-[:moon:]: https://www.npmjs.com/package/@extra-integer/prev-pow2.min
-[:ledger:]: https://unpkg.com/@extra-integer/prev-pow2/
-[:vhs:]: https://asciinema.org/a/337158
 [prevPow2]: https://github.com/nodef/extra-integer/wiki/prevPow2

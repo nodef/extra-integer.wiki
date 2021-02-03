@@ -1,4 +1,12 @@
-Checks if two values have equal sign. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if two values have equal sign.
+[:package:](https://www.npmjs.com/package/@extra-integer/sign-equal)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-integer)
+[:running:](https://npm.runkit.com/@extra-integer/sign-equal)
+[:vhs:](https://asciinema.org/a/319553)
+[:moon:](https://www.npmjs.com/package/@extra-integer/sign-equal.min)
+[:scroll:](https://unpkg.com/@extra-integer/sign-equal/)
+[:newspaper:](https://nodef.github.io/extra-integer/)
+[:blue_book:](https://github.com/nodef/extra-integer/wiki/)
 
 > Similar: [abs], [signEqual].
 
@@ -21,6 +29,7 @@ integer.signEqual(20, -13);
 
 integer.signEqual(-21, -13);
 // true
+```
 
 <br>
 <br>
@@ -30,10 +39,5 @@ integer.signEqual(-21, -13);
 
 - [XOR method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#DetectOppositeSigns)
 
-[:running:]: https://npm.runkit.com/@extra-integer/sign-equal
-[:package:]: https://www.npmjs.com/package/@extra-integer/sign-equal
-[:moon:]: https://www.npmjs.com/package/@extra-integer/sign-equal.min
-[:vhs:]: https://asciinema.org/a/319553
-[:ledger:]: https://unpkg.com/@extra-integer/sign-equal/
 [abs]: https://github.com/nodef/extra-integer/wiki/abs
 [signEqual]: https://github.com/nodef/extra-integer/wiki/signEqual

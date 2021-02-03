@@ -1,4 +1,12 @@
-Gets [absolute value]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets [absolute value].
+[:package:](https://www.npmjs.com/package/@extra-integer/abs)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-integer)
+[:running:](https://npm.runkit.com/@extra-integer/abs)
+[:vhs:](https://asciinema.org/a/319545)
+[:moon:](https://www.npmjs.com/package/@extra-integer/abs.min)
+[:scroll:](https://unpkg.com/@extra-integer/abs/)
+[:newspaper:](https://nodef.github.io/extra-integer/)
+[:blue_book:](https://github.com/nodef/extra-integer/wiki/)
 
 > Similar: [abs], [signEqual].
 
@@ -32,10 +40,5 @@ integer.abs(-68);
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [absolute value]: https://en.wikipedia.org/wiki/Absolute_value
-[:running:]: https://npm.runkit.com/@extra-integer/abs
-[:package:]: https://www.npmjs.com/package/@extra-integer/abs
-[:moon:]: https://www.npmjs.com/package/@extra-integer/abs.min
-[:vhs:]: https://asciinema.org/a/319545
-[:ledger:]: https://unpkg.com/@extra-integer/abs/
 [abs]: https://github.com/nodef/extra-integer/wiki/abs
 [signEqual]: https://github.com/nodef/extra-integer/wiki/signEqual
