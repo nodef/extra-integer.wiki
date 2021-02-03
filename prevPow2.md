@@ -1,4 +1,5 @@
 Gets previous [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
 ```javascript

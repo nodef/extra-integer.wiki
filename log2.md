@@ -1,4 +1,5 @@
 Gets [log-base-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [log2], [log10].<br>
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 

@@ -1,4 +1,5 @@
 Checks if two values have equal sign. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [abs], [signEqual].
 
 ```javascript

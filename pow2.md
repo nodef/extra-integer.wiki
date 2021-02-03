@@ -1,4 +1,5 @@
 Gets [power-of-2]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [pow2], [pow10].<br>
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
 
