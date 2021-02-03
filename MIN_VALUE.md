@@ -6,7 +6,7 @@ integer.MIN_VALUE;
 ```
 
 ```javascript
-const integer = require('extra-integer');
+const integer = require("extra-integer");
 
 integer.MIN_VALUE;
 // -2147483648

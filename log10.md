@@ -8,7 +8,7 @@ integer.log10(x);
 ```
 
 ```javascript
-const integer = require('extra-integer');
+const integer = require("extra-integer");
 
 integer.log10(10000);
 // 4

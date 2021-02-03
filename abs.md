@@ -7,7 +7,7 @@ integer.abs(x);
 ```
 
 ```javascript
-const integer = require('extra-integer');
+const integer = require("extra-integer");
 
 integer.abs(-92);
 // 92

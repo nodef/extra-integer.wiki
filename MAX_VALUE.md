@@ -6,7 +6,7 @@ integer.MAX_VALUE;
 ```
 
 ```javascript
-const integer = require('extra-integer');
+const integer = require("extra-integer");
 
 integer.MAX_VALUE;
 // 2147483647

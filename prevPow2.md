@@ -7,7 +7,7 @@ integer.prevPow2(x);
 ```
 
 ```javascript
-const integer = require('extra-integer');
+const integer = require("extra-integer");
 
 integer.prevPow2(63);
 // 32

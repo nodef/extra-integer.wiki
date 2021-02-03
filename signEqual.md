@@ -8,7 +8,7 @@ integer.signEqual(x, y);
 ```
 
 ```javascript
-const integer = require('extra-integer');
+const integer = require("extra-integer");
 
 integer.signEqual(20, 12);
 // true

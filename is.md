@@ -6,7 +6,7 @@ integer.is(v);
 ```
 
 ```javascript
-const integer = require('extra-integer');
+const integer = require("extra-integer");
 
 integer.is(95);
 // true
@@ -14,7 +14,7 @@ integer.is(95);
 integer.is(9.11e-31);
 // false
 
-integer.is('e');
+integer.is("e");
 // false
 ```
 

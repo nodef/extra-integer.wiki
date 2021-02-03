@@ -7,7 +7,7 @@ integer.isPow2(x);
 ```
 
 ```javascript
-const integer = require('extra-integer');
+const integer = require("extra-integer");
 
 integer.isPow2(1024);
 // true

@@ -8,7 +8,7 @@ integer.log2(x);
 ```
 
 ```javascript
-const integer = require('extra-integer');
+const integer = require("extra-integer");
 
 integer.log2(64);
 // 6
