@@ -1,12 +1,4 @@
 Finds [log-base-10].
-[:package:](https://www.npmjs.com/package/@extra-integer/log-10)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-integer)
-[:running:](https://npm.runkit.com/@extra-integer/log-10)
-[:vhs:](https://asciinema.org/a/319548)
-[:moon:](https://www.npmjs.com/package/@extra-integer/log-10.min)
-[:scroll:](https://unpkg.com/@extra-integer/log-10/)
-[:newspaper:](https://nodef.github.io/extra-integer/)
-[:blue_book:](https://github.com/nodef/extra-integer/wiki/)
 
 > Alternatives: [log2], [log10].<br>
 > Similar: [log2], [pow2], [isPow2], [nextPow2], [prevPow2].
@@ -14,21 +6,24 @@ Finds [log-base-10].
 <br>
 
 ```javascript
-integer.log10(x);
+log10(x)
 // x: an int32
 ```
 
+<br>
+
 ```javascript
-const integer = require("extra-integer");
+const xinteger = require('extra-integer');
 
-integer.log10(10000);
-// 4
 
-integer.log10(999);
-// 2
+xinteger.log10(10000);
+// → 4
 
-integer.log10(1);
-// 0
+xinteger.log10(999);
+// → 2
+
+xinteger.log10(1);
+// → 0
 ```
 
 <br>

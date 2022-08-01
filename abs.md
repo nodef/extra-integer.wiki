@@ -1,33 +1,28 @@
 Gets [absolute value].
-[:package:](https://www.npmjs.com/package/@extra-integer/abs)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-integer)
-[:running:](https://npm.runkit.com/@extra-integer/abs)
-[:vhs:](https://asciinema.org/a/319545)
-[:moon:](https://www.npmjs.com/package/@extra-integer/abs.min)
-[:scroll:](https://unpkg.com/@extra-integer/abs/)
-[:newspaper:](https://nodef.github.io/extra-integer/)
-[:blue_book:](https://github.com/nodef/extra-integer/wiki/)
 
 > Similar: [abs], [signEqual].
 
 <br>
 
 ```javascript
-integer.abs(x);
+abs(x)
 // x: an int32
 ```
 
+<br>
+
 ```javascript
-const integer = require("extra-integer");
+const xinteger = require('extra-integer');
 
-integer.abs(-92);
-// 92
 
-integer.abs(61);
-// 61
+xinteger.abs(-92);
+// → 92
 
-integer.abs(-68);
-// 68
+xinteger.abs(61);
+// → 61
+
+xinteger.abs(-68);
+// → 68
 ```
 
 <br>

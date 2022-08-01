@@ -5,14 +5,17 @@ Maximum int32 value.
 <br>
 
 ```javascript
-integer.MAX_VALUE;
+MAX_VALUE
 ```
 
-```javascript
-const integer = require("extra-integer");
+<br>
 
-integer.MAX_VALUE;
-// 2147483647
+```javascript
+const xinteger = require('extra-integer');
+
+
+xinteger.MAX_VALUE;
+// → 2147483647
 ```
 
 [MIN_VALUE]: https://github.com/nodef/extra-integer/wiki/MIN_VALUE

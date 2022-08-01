@@ -5,14 +5,17 @@ Minimum int32 value.
 <br>
 
 ```javascript
-integer.MIN_VALUE;
+MIN_VALUE
 ```
 
-```javascript
-const integer = require("extra-integer");
+<br>
 
-integer.MIN_VALUE;
-// -2147483648
+```javascript
+const xinteger = require('extra-integer');
+
+
+xinteger.MIN_VALUE;
+// → -2147483648
 ```
 
 [MIN_VALUE]: https://github.com/nodef/extra-integer/wiki/MIN_VALUE
